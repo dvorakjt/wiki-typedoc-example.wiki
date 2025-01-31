@@ -1,8 +1,8 @@
-[API Reference](APIReference) / MinHeap
+[API Reference](API Reference) / MinHeap
 
 # Class: MinHeap
 
-Defined in: [min-heap.ts:6](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/min-heap.ts#L6)
+Defined in: [min-heap.ts:6](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/min-heap.ts#L6)
 
 A min heap: the lowest number contained in the heap will always be on top.
 
@@ -30,7 +30,7 @@ A min heap: the lowest number contained in the heap will always be on top.
 
 > `protected` **heap**: `number`[] = `[]`
 
-Defined in: [abstract-heap.ts:6](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L6)
+Defined in: [abstract-heap.ts:6](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L6)
 
 #### Inherited from
 
@@ -42,7 +42,7 @@ Defined in: [abstract-heap.ts:6](https://github.com/dvorakjt/wiki-typedoc-exampl
 
 > `protected` **heapifyDown**(`i`): `void`
 
-Defined in: [min-heap.ts:13](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/min-heap.ts#L13)
+Defined in: [min-heap.ts:13](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/min-heap.ts#L13)
 
 Moves the item at index i down in the heap as long as it is greater than
 one of its children.
@@ -69,7 +69,7 @@ The index whose value should be bubbled down through the heap.
 
 > `protected` **heapifyUp**(`i`): `void`
 
-Defined in: [min-heap.ts:41](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/min-heap.ts#L41)
+Defined in: [min-heap.ts:41](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/min-heap.ts#L41)
 
 Moves the item at index i up in the heap as long as it is less than its
 parent.
@@ -96,7 +96,7 @@ The index whose value should be bubbled up through the heap.
 
 > **insert**(`data`): `void`
 
-Defined in: [abstract-heap.ts:26](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L26)
+Defined in: [abstract-heap.ts:26](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L26)
 
 Inserts data into the heap and bubbles it up to its proper location within
 the heap.
@@ -123,7 +123,7 @@ The data to insert.
 
 > **isEmpty**(): `boolean`
 
-Defined in: [abstract-heap.ts:78](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L78)
+Defined in: [abstract-heap.ts:78](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L78)
 
 Returns true if the heap contains no items.
 
@@ -143,7 +143,7 @@ A boolean value indicating whether or not the heap is empty.
 
 > `protected` **leftChild**(`i`): `number`
 
-Defined in: [abstract-heap.ts:96](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L96)
+Defined in: [abstract-heap.ts:96](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L96)
 
 Returns the index of the left child of the element at i.
 
@@ -169,7 +169,7 @@ The index of the left child of the element at i.
 
 > `protected` **parent**(`i`): `number`
 
-Defined in: [abstract-heap.ts:87](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L87)
+Defined in: [abstract-heap.ts:87](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L87)
 
 Returns the index of the parent of the element at i.
 
@@ -195,7 +195,7 @@ The index of the parent of the element at i.
 
 > **peek**(): `number`
 
-Defined in: [abstract-heap.ts:56](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L56)
+Defined in: [abstract-heap.ts:56](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L56)
 
 Returns the extremum of the heap without removing it.
 
@@ -215,7 +215,7 @@ data of type `T`
 
 > **pop**(): `number`
 
-Defined in: [abstract-heap.ts:36](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L36)
+Defined in: [abstract-heap.ts:36](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L36)
 
 Removes the extremum of the heap and returns it.
 
@@ -235,7 +235,7 @@ data of type `T`
 
 > `protected` **rightChild**(`i`): `number`
 
-Defined in: [abstract-heap.ts:105](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L105)
+Defined in: [abstract-heap.ts:105](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L105)
 
 Returns the index of the right child of the element at i.
 
@@ -261,7 +261,7 @@ The index of the right child of the element at i.
 
 > **size**(): `number`
 
-Defined in: [abstract-heap.ts:69](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L69)
+Defined in: [abstract-heap.ts:69](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L69)
 
 Returns the number of items in the heap.
 
@@ -281,7 +281,7 @@ The number of items in the heap.
 
 > `protected` **swap**(`i`, `j`): `void`
 
-Defined in: [abstract-heap.ts:115](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/abstract-heap.ts#L115)
+Defined in: [abstract-heap.ts:115](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/abstract-heap.ts#L115)
 
 Swaps the values of the elements at indices i and j.
 

@@ -1,8 +1,8 @@
-[API Reference](APIReference) / Queue
+[API Reference](API Reference) / Queue
 
 # Class: Queue\<T\>
 
-Defined in: [queue.ts:3](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/queue.ts#L3)
+Defined in: [queue.ts:3](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/queue.ts#L3)
 
 ## Type Parameters
 
@@ -24,7 +24,7 @@ Defined in: [queue.ts:3](https://github.com/dvorakjt/wiki-typedoc-example/blob/d
 
 > **dequeue**(): `T`
 
-Defined in: [queue.ts:20](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/queue.ts#L20)
+Defined in: [queue.ts:20](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/queue.ts#L20)
 
 Removes the first item in the queue and returns it.
 
@@ -40,7 +40,7 @@ Data of type `T`
 
 > **enqueue**(`item`): `void`
 
-Defined in: [queue.ts:11](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/queue.ts#L11)
+Defined in: [queue.ts:11](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/queue.ts#L11)
 
 Adds an item to the end of the queue.
 
@@ -62,7 +62,7 @@ The item to be added.
 
 > **front**(): `T`
 
-Defined in: [queue.ts:38](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/queue.ts#L38)
+Defined in: [queue.ts:38](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/queue.ts#L38)
 
 Returns the first item in the queue but does not remove it.
 
@@ -78,7 +78,7 @@ Data of type `T`
 
 > **isEmpty**(): `boolean`
 
-Defined in: [queue.ts:65](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/queue.ts#L65)
+Defined in: [queue.ts:65](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/queue.ts#L65)
 
 Returns true if the queue contains no items.
 
@@ -94,7 +94,7 @@ A boolean value indicating whether or not the queue is empty.
 
 > **size**(): `number`
 
-Defined in: [queue.ts:56](https://github.com/dvorakjt/wiki-typedoc-example/blob/d3de7a615dae4e054152fd29c795229ad264c8a6/src/queue.ts#L56)
+Defined in: [queue.ts:56](https://github.com/dvorakjt/wiki-typedoc-example/blob/b684f535128c50e97a404b1d98410ae0667bb565/src/queue.ts#L56)
 
 Returns the number of items in the queue.
 
