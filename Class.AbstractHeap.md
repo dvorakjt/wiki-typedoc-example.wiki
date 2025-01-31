@@ -1,4 +1,4 @@
-[API Reference](API Reference) / AbstractHeap
+[API Reference](API%20Reference) / AbstractHeap
 
 # Class: `abstract` AbstractHeap\<T\>
 
