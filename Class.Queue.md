@@ -2,7 +2,7 @@
 
 # Class: Queue\<T\>
 
-Defined in: [queue.ts:3](https://github.com/dvorakjt/wiki-typedoc-example/blob/5873058d6757ff0b1dd63ba9bb6b3c2999d99552/src/queue.ts#L3)
+Defined in: [queue.ts:3](https://github.com/dvorakjt/wiki-typedoc-example/blob/68858857b1e727d5bbb2d46edbd84c0087937e30/src/queue.ts#L3)
 
 ## Type Parameters
 
@@ -24,7 +24,7 @@ Defined in: [queue.ts:3](https://github.com/dvorakjt/wiki-typedoc-example/blob/5
 
 > **enqueue**(`item`): `void`
 
-Defined in: [queue.ts:11](https://github.com/dvorakjt/wiki-typedoc-example/blob/5873058d6757ff0b1dd63ba9bb6b3c2999d99552/src/queue.ts#L11)
+Defined in: [queue.ts:11](https://github.com/dvorakjt/wiki-typedoc-example/blob/68858857b1e727d5bbb2d46edbd84c0087937e30/src/queue.ts#L11)
 
 Adds an item to the end of the queue.
 
@@ -46,7 +46,7 @@ The item to be added.
 
 > **dequeue**(): `T`
 
-Defined in: [queue.ts:20](https://github.com/dvorakjt/wiki-typedoc-example/blob/5873058d6757ff0b1dd63ba9bb6b3c2999d99552/src/queue.ts#L20)
+Defined in: [queue.ts:20](https://github.com/dvorakjt/wiki-typedoc-example/blob/68858857b1e727d5bbb2d46edbd84c0087937e30/src/queue.ts#L20)
 
 Removes the first item in the queue and returns it.
 
@@ -62,7 +62,7 @@ Data of type `T`
 
 > **front**(): `T`
 
-Defined in: [queue.ts:38](https://github.com/dvorakjt/wiki-typedoc-example/blob/5873058d6757ff0b1dd63ba9bb6b3c2999d99552/src/queue.ts#L38)
+Defined in: [queue.ts:38](https://github.com/dvorakjt/wiki-typedoc-example/blob/68858857b1e727d5bbb2d46edbd84c0087937e30/src/queue.ts#L38)
 
 Returns the first item in the queue but does not remove it.
 
@@ -78,7 +78,7 @@ Data of type `T`
 
 > **size**(): `number`
 
-Defined in: [queue.ts:56](https://github.com/dvorakjt/wiki-typedoc-example/blob/5873058d6757ff0b1dd63ba9bb6b3c2999d99552/src/queue.ts#L56)
+Defined in: [queue.ts:56](https://github.com/dvorakjt/wiki-typedoc-example/blob/68858857b1e727d5bbb2d46edbd84c0087937e30/src/queue.ts#L56)
 
 Returns the number of items in the queue.
 
@@ -94,7 +94,7 @@ The length of the queue.
 
 > **isEmpty**(): `boolean`
 
-Defined in: [queue.ts:65](https://github.com/dvorakjt/wiki-typedoc-example/blob/5873058d6757ff0b1dd63ba9bb6b3c2999d99552/src/queue.ts#L65)
+Defined in: [queue.ts:65](https://github.com/dvorakjt/wiki-typedoc-example/blob/68858857b1e727d5bbb2d46edbd84c0087937e30/src/queue.ts#L65)
 
 Returns true if the queue contains no items.
 
