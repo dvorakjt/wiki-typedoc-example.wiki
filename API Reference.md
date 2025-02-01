@@ -1,3 +1,7 @@
+**wiki-typedoc-example**
+
+***
+
 API Reference
 
 ## Classes
